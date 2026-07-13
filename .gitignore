@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Deployment bundles
+*.zip
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files
+.env
+
+# Elastic Beanstalk local config
+.elasticbeanstalk/
+
+# OS files
+.DS_Store
+Thumbs.db

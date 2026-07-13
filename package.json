@@ -1,0 +1,16 @@
+{
+  "name": "eb-demo-app",
+  "version": "1.0.0",
+  "description": "Simple Node.js Express app to demonstrate AWS Elastic Beanstalk",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "license": "MIT"
+}
